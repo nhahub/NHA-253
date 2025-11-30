@@ -1,0 +1,129 @@
+﻿@model EMS.ViewModels.HomeViewModel
+@{
+    ViewData["Title"] = "Home Page";
+}
+
+
+<div class="container py-5">
+    <!-- Hero Section -->
+    <div class="row align-items-center mb-5">
+        <div class="col-lg-6 mb-4 mb-lg-0">
+            <h1 class="display-3 fw-bold mb-3" style="color: #1e3a8a;">Employee Management System</h1>
+            <p class="lead text-muted mb-4">Streamline your workforce management with our comprehensive employee portal. Track, manage, and organize your team efficiently.</p>
+            <div class="d-flex gap-3">
+                <a asp-controller="Employee" asp-action="List" class="btn btn-lg text-white" style="background-color: #1e3a8a;">
+                    <i class="bi bi-people-fill me-2"></i>View Employees
+                </a>
+                <a asp-controller="Employee" asp-action="Create" class="btn btn-lg btn-outline-secondary">
+                    <i class="bi bi-person-plus me-2"></i>Add New
+                </a>
+            </div>
+        </div>
+        <div class="col-lg-6">
+            <div class="card border-0 shadow-lg" style="background: linear-gradient(135deg, #1e3a8a 0%, #3b82f6 100%);">
+                <div class="card-body p-5 text-white text-center">
+                    <i class="bi bi-diagram-3 display-1 mb-3"></i>
+                    <h3 class="fw-bold">Manage with Confidence</h3>
+                    <p class="mb-0">Your complete workforce solution</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Features Section -->
+    <div class="row g-4 mb-5">
+        <div class="col-md-4">
+            <div class="card h-100 border-0 shadow-sm hover-card">
+                <div class="card-body text-center p-4">
+                    <div class="rounded-circle d-inline-flex align-items-center justify-content-center mb-3" 
+                         style="width: 80px; height: 80px; background-color: #e0e7ff;">
+                        <i class="bi bi-person-badge display-4" style="color: #1e3a8a;"></i>
+                    </div>
+                    <h5 class="card-title fw-bold mb-3">Employee Records</h5>
+                    <p class="card-text text-muted">Maintain detailed employee profiles with all essential information in one place.</p>
+                    <a asp-controller="Employee" asp-action="List" class="btn btn-sm btn-outline-primary mt-2">View Employees</a>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-4">
+            <div class="card h-100 border-0 shadow-sm hover-card">
+                <div class="card-body text-center p-4">
+                    <div class="rounded-circle d-inline-flex align-items-center justify-content-center mb-3" 
+                         style="width: 80px; height: 80px; background-color: #e0e7ff;">
+                        <i class="bi bi-graph-up display-4" style="color: #1e3a8a;"></i>
+                    </div>
+                    <h5 class="card-title fw-bold mb-3">Track Performance</h5>
+                    <p class="card-text text-muted">Monitor and evaluate employee performance with comprehensive analytics.</p>
+                    <a asp-controller="Performance" asp-action="Index" class="btn btn-sm btn-outline-primary mt-2">View Analytics</a>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-4">
+            <div class="card h-100 border-0 shadow-sm hover-card">
+                <div class="card-body text-center p-4">
+                    <div class="rounded-circle d-inline-flex align-items-center justify-content-center mb-3" 
+                         style="width: 80px; height: 80px; background-color: #e0e7ff;">
+                        <i class="bi bi-shield-check display-4" style="color: #1e3a8a;"></i>
+                    </div>
+                    <h5 class="card-title fw-bold mb-3">Secure & Reliable</h5>
+                    <p class="card-text text-muted">Your data is protected with enterprise-grade security measures.</p>
+                    <a asp-controller="Home" asp-action="Privacy" class="btn btn-sm btn-outline-primary mt-2">Learn More</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Quick Stats Section -->
+    <div class="row g-4">
+        <div class="col-12">
+            <h2 class="text-center fw-bold mb-4" style="color: #1e3a8a;">Quick Overview</h2>
+        </div>
+        <div class="col-md-3 col-sm-6">
+            <div class="card border-0 shadow-sm text-center" style="background-color: #f8fafc;">
+                <div class="card-body p-4">
+                    <i class="bi bi-people display-4 mb-3" style="color: #1e3a8a;"></i>
+                    <h3 class="fw-bold mb-1">@Model.TotalEmployees</h3>
+                    <p class="text-muted mb-0">Total Employees</p>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-3 col-sm-6">
+            <div class="card border-0 shadow-sm text-center" style="background-color: #f8fafc;">
+                <div class="card-body p-4">
+                    <i class="bi bi-building display-4 mb-3" style="color: #1e3a8a;"></i>
+                    <h3 class="fw-bold mb-1">@Model.TotalDepartments</h3>
+                    <p class="text-muted mb-0">Departments</p>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-3 col-sm-6">
+            <div class="card border-0 shadow-sm text-center" style="background-color: #f8fafc;">
+                <div class="card-body p-4">
+                    <i class="bi bi-briefcase display-4 mb-3" style="color: #1e3a8a;"></i>
+                    <h3 class="fw-bold mb-1">@Model.TotalDesignations</h3>
+                    <p class="text-muted mb-0">Designations</p>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-3 col-sm-6">
+            <div class="card border-0 shadow-sm text-center" style="background-color: #f8fafc;">
+                <div class="card-body p-4">
+                    <i class="bi bi-person-badge display-4 mb-3" style="color: #1e3a8a;"></i>
+                    <h3 class="fw-bold mb-1">@Model.TotalEmployeeTypes</h3>
+                    <p class="text-muted mb-0">Employee Types</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<style>
+    .hover-card {
+        transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+    
+    .hover-card:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 10px 25px rgba(30, 58, 138, 0.15) !important;
+    }
+</style>

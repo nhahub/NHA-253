@@ -1,0 +1,629 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\visual studio\\EMS\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{0E6ED10A-04AC-401A-BC3D-308C4DE4FE58}|EMS\\EMS.csproj|d:\\visual studio\\ems\\ems\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0E6ED10A-04AC-401A-BC3D-308C4DE4FE58}|EMS\\EMS.csproj|solutionrelative:ems\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E6ED10A-04AC-401A-BC3D-308C4DE4FE58}|EMS\\EMS.csproj|d:\\visual studio\\ems\\ems\\viewmodels\\employeelistviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0E6ED10A-04AC-401A-BC3D-308C4DE4FE58}|EMS\\EMS.csproj|solutionrelative:ems\\viewmodels\\employeelistviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E6ED10A-04AC-401A-BC3D-308C4DE4FE58}|EMS\\EMS.csproj|d:\\visual studio\\ems\\ems\\viewmodels\\employeecreateupdateviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0E6ED10A-04AC-401A-BC3D-308C4DE4FE58}|EMS\\EMS.csproj|solutionrelative:ems\\viewmodels\\employeecreateupdateviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E6ED10A-04AC-401A-BC3D-308C4DE4FE58}|EMS\\EMS.csproj|d:\\visual studio\\ems\\ems\\services\\employeeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0E6ED10A-04AC-401A-BC3D-308C4DE4FE58}|EMS\\EMS.csproj|solutionrelative:ems\\services\\employeeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E6ED10A-04AC-401A-BC3D-308C4DE4FE58}|EMS\\EMS.csproj|d:\\visual studio\\ems\\ems\\models\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0E6ED10A-04AC-401A-BC3D-308C4DE4FE58}|EMS\\EMS.csproj|solutionrelative:ems\\models\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E6ED10A-04AC-401A-BC3D-308C4DE4FE58}|EMS\\EMS.csproj|d:\\visual studio\\ems\\ems\\controllers\\employeecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0E6ED10A-04AC-401A-BC3D-308C4DE4FE58}|EMS\\EMS.csproj|solutionrelative:ems\\controllers\\employeecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E6ED10A-04AC-401A-BC3D-308C4DE4FE58}|EMS\\EMS.csproj|d:\\visual studio\\ems\\ems\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{0E6ED10A-04AC-401A-BC3D-308C4DE4FE58}|EMS\\EMS.csproj|solutionrelative:ems\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E6ED10A-04AC-401A-BC3D-308C4DE4FE58}|EMS\\EMS.csproj|d:\\visual studio\\ems\\ems\\viewmodels\\reportsviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0E6ED10A-04AC-401A-BC3D-308C4DE4FE58}|EMS\\EMS.csproj|solutionrelative:ems\\viewmodels\\reportsviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E6ED10A-04AC-401A-BC3D-308C4DE4FE58}|EMS\\EMS.csproj|d:\\visual studio\\ems\\ems\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0E6ED10A-04AC-401A-BC3D-308C4DE4FE58}|EMS\\EMS.csproj|solutionrelative:ems\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E6ED10A-04AC-401A-BC3D-308C4DE4FE58}|EMS\\EMS.csproj|d:\\visual studio\\ems\\ems\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0E6ED10A-04AC-401A-BC3D-308C4DE4FE58}|EMS\\EMS.csproj|solutionrelative:ems\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E6ED10A-04AC-401A-BC3D-308C4DE4FE58}|EMS\\EMS.csproj|d:\\visual studio\\ems\\ems\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0E6ED10A-04AC-401A-BC3D-308C4DE4FE58}|EMS\\EMS.csproj|solutionrelative:ems\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E6ED10A-04AC-401A-BC3D-308C4DE4FE58}|EMS\\EMS.csproj|d:\\visual studio\\ems\\ems\\controllers\\reportscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0E6ED10A-04AC-401A-BC3D-308C4DE4FE58}|EMS\\EMS.csproj|solutionrelative:ems\\controllers\\reportscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E6ED10A-04AC-401A-BC3D-308C4DE4FE58}|EMS\\EMS.csproj|d:\\visual studio\\ems\\ems\\views\\reports\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0E6ED10A-04AC-401A-BC3D-308C4DE4FE58}|EMS\\EMS.csproj|solutionrelative:ems\\views\\reports\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E6ED10A-04AC-401A-BC3D-308C4DE4FE58}|EMS\\EMS.csproj|d:\\visual studio\\ems\\ems\\controllers\\departmentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0E6ED10A-04AC-401A-BC3D-308C4DE4FE58}|EMS\\EMS.csproj|solutionrelative:ems\\controllers\\departmentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E6ED10A-04AC-401A-BC3D-308C4DE4FE58}|EMS\\EMS.csproj|d:\\visual studio\\ems\\ems\\viewmodels\\departmentlistviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0E6ED10A-04AC-401A-BC3D-308C4DE4FE58}|EMS\\EMS.csproj|solutionrelative:ems\\viewmodels\\departmentlistviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E6ED10A-04AC-401A-BC3D-308C4DE4FE58}|EMS\\EMS.csproj|d:\\visual studio\\ems\\ems\\views\\department\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0E6ED10A-04AC-401A-BC3D-308C4DE4FE58}|EMS\\EMS.csproj|solutionrelative:ems\\views\\department\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E6ED10A-04AC-401A-BC3D-308C4DE4FE58}|EMS\\EMS.csproj|d:\\visual studio\\ems\\ems\\viewmodels\\performanceviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0E6ED10A-04AC-401A-BC3D-308C4DE4FE58}|EMS\\EMS.csproj|solutionrelative:ems\\viewmodels\\performanceviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E6ED10A-04AC-401A-BC3D-308C4DE4FE58}|EMS\\EMS.csproj|d:\\visual studio\\ems\\ems\\views\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0E6ED10A-04AC-401A-BC3D-308C4DE4FE58}|EMS\\EMS.csproj|solutionrelative:ems\\views\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E6ED10A-04AC-401A-BC3D-308C4DE4FE58}|EMS\\EMS.csproj|d:\\visual studio\\ems\\ems\\views\\account\\signup.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0E6ED10A-04AC-401A-BC3D-308C4DE4FE58}|EMS\\EMS.csproj|solutionrelative:ems\\views\\account\\signup.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E6ED10A-04AC-401A-BC3D-308C4DE4FE58}|EMS\\EMS.csproj|d:\\visual studio\\ems\\ems\\controllers\\performancecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0E6ED10A-04AC-401A-BC3D-308C4DE4FE58}|EMS\\EMS.csproj|solutionrelative:ems\\controllers\\performancecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E6ED10A-04AC-401A-BC3D-308C4DE4FE58}|EMS\\EMS.csproj|d:\\visual studio\\ems\\ems\\views\\performance\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0E6ED10A-04AC-401A-BC3D-308C4DE4FE58}|EMS\\EMS.csproj|solutionrelative:ems\\views\\performance\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E6ED10A-04AC-401A-BC3D-308C4DE4FE58}|EMS\\EMS.csproj|d:\\visual studio\\ems\\ems\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0E6ED10A-04AC-401A-BC3D-308C4DE4FE58}|EMS\\EMS.csproj|solutionrelative:ems\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E6ED10A-04AC-401A-BC3D-308C4DE4FE58}|EMS\\EMS.csproj|d:\\visual studio\\ems\\ems\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0E6ED10A-04AC-401A-BC3D-308C4DE4FE58}|EMS\\EMS.csproj|solutionrelative:ems\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E6ED10A-04AC-401A-BC3D-308C4DE4FE58}|EMS\\EMS.csproj|d:\\visual studio\\ems\\ems\\viewmodels\\homeviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0E6ED10A-04AC-401A-BC3D-308C4DE4FE58}|EMS\\EMS.csproj|solutionrelative:ems\\viewmodels\\homeviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E6ED10A-04AC-401A-BC3D-308C4DE4FE58}|EMS\\EMS.csproj|d:\\visual studio\\ems\\ems\\views\\employee\\list.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0E6ED10A-04AC-401A-BC3D-308C4DE4FE58}|EMS\\EMS.csproj|solutionrelative:ems\\views\\employee\\list.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E6ED10A-04AC-401A-BC3D-308C4DE4FE58}|EMS\\EMS.csproj|d:\\visual studio\\ems\\ems\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0E6ED10A-04AC-401A-BC3D-308C4DE4FE58}|EMS\\EMS.csproj|solutionrelative:ems\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E6ED10A-04AC-401A-BC3D-308C4DE4FE58}|EMS\\EMS.csproj|d:\\visual studio\\ems\\ems\\views\\employee\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0E6ED10A-04AC-401A-BC3D-308C4DE4FE58}|EMS\\EMS.csproj|solutionrelative:ems\\views\\employee\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E6ED10A-04AC-401A-BC3D-308C4DE4FE58}|EMS\\EMS.csproj|d:\\visual studio\\ems\\ems\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0E6ED10A-04AC-401A-BC3D-308C4DE4FE58}|EMS\\EMS.csproj|solutionrelative:ems\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E6ED10A-04AC-401A-BC3D-308C4DE4FE58}|EMS\\EMS.csproj|d:\\visual studio\\ems\\ems\\views\\shared\\_validationscriptspartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0E6ED10A-04AC-401A-BC3D-308C4DE4FE58}|EMS\\EMS.csproj|solutionrelative:ems\\views\\shared\\_validationscriptspartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E6ED10A-04AC-401A-BC3D-308C4DE4FE58}|EMS\\EMS.csproj|d:\\visual studio\\ems\\ems\\wwwroot\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{0E6ED10A-04AC-401A-BC3D-308C4DE4FE58}|EMS\\EMS.csproj|solutionrelative:ems\\wwwroot\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E6ED10A-04AC-401A-BC3D-308C4DE4FE58}|EMS\\EMS.csproj|d:\\visual studio\\ems\\ems\\models\\employeetype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0E6ED10A-04AC-401A-BC3D-308C4DE4FE58}|EMS\\EMS.csproj|solutionrelative:ems\\models\\employeetype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E6ED10A-04AC-401A-BC3D-308C4DE4FE58}|EMS\\EMS.csproj|d:\\visual studio\\ems\\ems\\models\\department.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0E6ED10A-04AC-401A-BC3D-308C4DE4FE58}|EMS\\EMS.csproj|solutionrelative:ems\\models\\department.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E6ED10A-04AC-401A-BC3D-308C4DE4FE58}|EMS\\EMS.csproj|d:\\visual studio\\ems\\ems\\views\\home\\privacy.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0E6ED10A-04AC-401A-BC3D-308C4DE4FE58}|EMS\\EMS.csproj|solutionrelative:ems\\views\\home\\privacy.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E6ED10A-04AC-401A-BC3D-308C4DE4FE58}|EMS\\EMS.csproj|d:\\visual studio\\ems\\ems\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{0E6ED10A-04AC-401A-BC3D-308C4DE4FE58}|EMS\\EMS.csproj|solutionrelative:ems\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E6ED10A-04AC-401A-BC3D-308C4DE4FE58}|EMS\\EMS.csproj|d:\\visual studio\\ems\\ems\\wwwroot\\js\\site.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{0E6ED10A-04AC-401A-BC3D-308C4DE4FE58}|EMS\\EMS.csproj|solutionrelative:ems\\wwwroot\\js\\site.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E6ED10A-04AC-401A-BC3D-308C4DE4FE58}|EMS\\EMS.csproj|d:\\visual studio\\ems\\ems\\models\\designation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0E6ED10A-04AC-401A-BC3D-308C4DE4FE58}|EMS\\EMS.csproj|solutionrelative:ems\\models\\designation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E6ED10A-04AC-401A-BC3D-308C4DE4FE58}|EMS\\EMS.csproj|d:\\visual studio\\ems\\ems\\ems.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{0E6ED10A-04AC-401A-BC3D-308C4DE4FE58}|EMS\\EMS.csproj|solutionrelative:ems\\ems.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E6ED10A-04AC-401A-BC3D-308C4DE4FE58}|EMS\\EMS.csproj|d:\\visual studio\\ems\\ems\\migrations\\20251106172353_first.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0E6ED10A-04AC-401A-BC3D-308C4DE4FE58}|EMS\\EMS.csproj|solutionrelative:ems\\migrations\\20251106172353_first.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\visual studio\\EMS\\EMS\\Program.cs",
+              "RelativeDocumentMoniker": "EMS\\Program.cs",
+              "ToolTip": "D:\\visual studio\\EMS\\EMS\\Program.cs",
+              "RelativeToolTip": "EMS\\Program.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAAACAAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-26T17:16:54.386Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "appsettings.Development.json",
+              "DocumentMoniker": "D:\\visual studio\\EMS\\EMS\\appsettings.Development.json",
+              "RelativeDocumentMoniker": "EMS\\appsettings.Development.json",
+              "ToolTip": "D:\\visual studio\\EMS\\EMS\\appsettings.Development.json",
+              "RelativeToolTip": "EMS\\appsettings.Development.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-10-26T17:04:35.013Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "EmployeeController.cs",
+              "DocumentMoniker": "D:\\visual studio\\EMS\\EMS\\Controllers\\EmployeeController.cs",
+              "RelativeDocumentMoniker": "EMS\\Controllers\\EmployeeController.cs",
+              "ToolTip": "D:\\visual studio\\EMS\\EMS\\Controllers\\EmployeeController.cs",
+              "RelativeToolTip": "EMS\\Controllers\\EmployeeController.cs",
+              "ViewState": "AgIAALUAAAAAAAAAAAAAALgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-26T17:47:43.863Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Employee.cs",
+              "DocumentMoniker": "D:\\visual studio\\EMS\\EMS\\Models\\Employee.cs",
+              "RelativeDocumentMoniker": "EMS\\Models\\Employee.cs",
+              "ToolTip": "D:\\visual studio\\EMS\\EMS\\Models\\Employee.cs",
+              "RelativeToolTip": "EMS\\Models\\Employee.cs",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAAACMAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-26T16:42:19.045Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "EmployeeService.cs",
+              "DocumentMoniker": "D:\\visual studio\\EMS\\EMS\\Services\\EmployeeService.cs",
+              "RelativeDocumentMoniker": "EMS\\Services\\EmployeeService.cs",
+              "ToolTip": "D:\\visual studio\\EMS\\EMS\\Services\\EmployeeService.cs",
+              "RelativeToolTip": "EMS\\Services\\EmployeeService.cs",
+              "ViewState": "AgIAAFQAAAAAAAAAAAAqwFgAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-26T17:01:35.475Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "EmployeeCreateUpdateViewModel.cs",
+              "DocumentMoniker": "D:\\visual studio\\EMS\\EMS\\ViewModels\\EmployeeCreateUpdateViewModel.cs",
+              "RelativeDocumentMoniker": "EMS\\ViewModels\\EmployeeCreateUpdateViewModel.cs",
+              "ToolTip": "D:\\visual studio\\EMS\\EMS\\ViewModels\\EmployeeCreateUpdateViewModel.cs",
+              "RelativeToolTip": "EMS\\ViewModels\\EmployeeCreateUpdateViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAD0AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-26T16:50:14.858Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "EmployeeListViewModel.cs",
+              "DocumentMoniker": "D:\\visual studio\\EMS\\EMS\\ViewModels\\EmployeeListViewModel.cs",
+              "RelativeDocumentMoniker": "EMS\\ViewModels\\EmployeeListViewModel.cs",
+              "ToolTip": "D:\\visual studio\\EMS\\EMS\\ViewModels\\EmployeeListViewModel.cs",
+              "RelativeToolTip": "EMS\\ViewModels\\EmployeeListViewModel.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAQwAcAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-26T16:49:28.218Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "D:\\visual studio\\EMS\\EMS\\Data\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "EMS\\Data\\ApplicationDbContext.cs",
+              "ToolTip": "D:\\visual studio\\EMS\\EMS\\Data\\ApplicationDbContext.cs",
+              "RelativeToolTip": "EMS\\Data\\ApplicationDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEIAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-26T16:51:29.594Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ErrorViewModel.cs",
+              "DocumentMoniker": "D:\\visual studio\\EMS\\EMS\\Models\\ErrorViewModel.cs",
+              "RelativeDocumentMoniker": "EMS\\Models\\ErrorViewModel.cs",
+              "ToolTip": "D:\\visual studio\\EMS\\EMS\\Models\\ErrorViewModel.cs",
+              "RelativeToolTip": "EMS\\Models\\ErrorViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAABGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-26T16:39:18.768Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "D:\\visual studio\\EMS\\EMS\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "EMS\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "D:\\visual studio\\EMS\\EMS\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "EMS\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADEAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-26T18:08:27.341Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\visual studio\\EMS\\EMS\\Views\\Performance\\Index.cshtml",
+              "RelativeDocumentMoniker": "EMS\\Views\\Performance\\Index.cshtml",
+              "ToolTip": "D:\\visual studio\\EMS\\EMS\\Views\\Performance\\Index.cshtml",
+              "RelativeToolTip": "EMS\\Views\\Performance\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAL4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-29T19:33:56.342Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "PerformanceViewModel.cs",
+              "DocumentMoniker": "D:\\visual studio\\EMS\\EMS\\ViewModels\\PerformanceViewModel.cs",
+              "RelativeDocumentMoniker": "EMS\\ViewModels\\PerformanceViewModel.cs",
+              "ToolTip": "D:\\visual studio\\EMS\\EMS\\ViewModels\\PerformanceViewModel.cs",
+              "RelativeToolTip": "EMS\\ViewModels\\PerformanceViewModel.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAUwB0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-29T19:35:45.482Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ReportsViewModel.cs",
+              "DocumentMoniker": "D:\\visual studio\\EMS\\EMS\\ViewModels\\ReportsViewModel.cs",
+              "RelativeDocumentMoniker": "EMS\\ViewModels\\ReportsViewModel.cs",
+              "ToolTip": "D:\\visual studio\\EMS\\EMS\\ViewModels\\ReportsViewModel.cs",
+              "RelativeToolTip": "EMS\\ViewModels\\ReportsViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-30T15:39:31.462Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\visual studio\\EMS\\EMS\\Views\\Department\\Index.cshtml",
+              "RelativeDocumentMoniker": "EMS\\Views\\Department\\Index.cshtml",
+              "ToolTip": "D:\\visual studio\\EMS\\EMS\\Views\\Department\\Index.cshtml",
+              "RelativeToolTip": "EMS\\Views\\Department\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-30T14:28:27.23Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\visual studio\\EMS\\EMS\\Views\\Reports\\Index.cshtml",
+              "RelativeDocumentMoniker": "EMS\\Views\\Reports\\Index.cshtml",
+              "ToolTip": "D:\\visual studio\\EMS\\EMS\\Views\\Reports\\Index.cshtml",
+              "RelativeToolTip": "EMS\\Views\\Reports\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-30T15:33:07.795Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "ReportsController.cs",
+              "DocumentMoniker": "D:\\visual studio\\EMS\\EMS\\Controllers\\ReportsController.cs",
+              "RelativeDocumentMoniker": "EMS\\Controllers\\ReportsController.cs",
+              "ToolTip": "D:\\visual studio\\EMS\\EMS\\Controllers\\ReportsController.cs",
+              "RelativeToolTip": "EMS\\Controllers\\ReportsController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAG4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-30T15:41:22.651Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "DepartmentListViewModel.cs",
+              "DocumentMoniker": "D:\\visual studio\\EMS\\EMS\\ViewModels\\DepartmentListViewModel.cs",
+              "RelativeDocumentMoniker": "EMS\\ViewModels\\DepartmentListViewModel.cs",
+              "ToolTip": "D:\\visual studio\\EMS\\EMS\\ViewModels\\DepartmentListViewModel.cs",
+              "RelativeToolTip": "EMS\\ViewModels\\DepartmentListViewModel.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAYwA8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-30T14:31:04.64Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "DepartmentController.cs",
+              "DocumentMoniker": "D:\\visual studio\\EMS\\EMS\\Controllers\\DepartmentController.cs",
+              "RelativeDocumentMoniker": "EMS\\Controllers\\DepartmentController.cs",
+              "ToolTip": "D:\\visual studio\\EMS\\EMS\\Controllers\\DepartmentController.cs",
+              "RelativeToolTip": "EMS\\Controllers\\DepartmentController.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAiwAkAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-30T14:32:09.957Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Login.cshtml",
+              "DocumentMoniker": "D:\\visual studio\\EMS\\EMS\\Views\\Account\\Login.cshtml",
+              "RelativeDocumentMoniker": "EMS\\Views\\Account\\Login.cshtml",
+              "ToolTip": "D:\\visual studio\\EMS\\EMS\\Views\\Account\\Login.cshtml",
+              "RelativeToolTip": "EMS\\Views\\Account\\Login.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-29T21:09:32.598Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Signup.cshtml",
+              "DocumentMoniker": "D:\\visual studio\\EMS\\EMS\\Views\\Account\\Signup.cshtml",
+              "RelativeDocumentMoniker": "EMS\\Views\\Account\\Signup.cshtml",
+              "ToolTip": "D:\\visual studio\\EMS\\EMS\\Views\\Account\\Signup.cshtml",
+              "RelativeToolTip": "EMS\\Views\\Account\\Signup.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-29T21:10:02.432Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "_ViewImports.cshtml",
+              "DocumentMoniker": "D:\\visual studio\\EMS\\EMS\\Views\\_ViewImports.cshtml",
+              "RelativeDocumentMoniker": "EMS\\Views\\_ViewImports.cshtml",
+              "ToolTip": "D:\\visual studio\\EMS\\EMS\\Views\\_ViewImports.cshtml",
+              "RelativeToolTip": "EMS\\Views\\_ViewImports.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-26T18:13:49.711Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\visual studio\\EMS\\EMS\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "EMS\\Views\\Home\\Index.cshtml",
+              "ToolTip": "D:\\visual studio\\EMS\\EMS\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "EMS\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-26T17:51:16.537Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "PerformanceController.cs",
+              "DocumentMoniker": "D:\\visual studio\\EMS\\EMS\\Controllers\\PerformanceController.cs",
+              "RelativeDocumentMoniker": "EMS\\Controllers\\PerformanceController.cs",
+              "ToolTip": "D:\\visual studio\\EMS\\EMS\\Controllers\\PerformanceController.cs",
+              "RelativeToolTip": "EMS\\Controllers\\PerformanceController.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAAAAkAAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-29T19:38:12.244Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "D:\\visual studio\\EMS\\EMS\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "EMS\\Controllers\\HomeController.cs",
+              "ToolTip": "D:\\visual studio\\EMS\\EMS\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "EMS\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-26T17:47:16.501Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "HomeViewModel.cs",
+              "DocumentMoniker": "D:\\visual studio\\EMS\\EMS\\ViewModels\\HomeViewModel.cs",
+              "RelativeDocumentMoniker": "EMS\\ViewModels\\HomeViewModel.cs",
+              "ToolTip": "D:\\visual studio\\EMS\\EMS\\ViewModels\\HomeViewModel.cs",
+              "RelativeToolTip": "EMS\\ViewModels\\HomeViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-29T19:13:40.619Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "List.cshtml",
+              "DocumentMoniker": "D:\\visual studio\\EMS\\EMS\\Views\\Employee\\List.cshtml",
+              "RelativeDocumentMoniker": "EMS\\Views\\Employee\\List.cshtml",
+              "ToolTip": "D:\\visual studio\\EMS\\EMS\\Views\\Employee\\List.cshtml",
+              "RelativeToolTip": "EMS\\Views\\Employee\\List.cshtml",
+              "ViewState": "AgIAAIIAAAAAAAAAAAAcwJMAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-29T19:08:05.051Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "D:\\visual studio\\EMS\\EMS\\Views\\Employee\\Details.cshtml",
+              "RelativeDocumentMoniker": "EMS\\Views\\Employee\\Details.cshtml",
+              "ToolTip": "D:\\visual studio\\EMS\\EMS\\Views\\Employee\\Details.cshtml",
+              "RelativeToolTip": "EMS\\Views\\Employee\\Details.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-29T19:06:22.86Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "_ViewStart.cshtml",
+              "DocumentMoniker": "D:\\visual studio\\EMS\\EMS\\Views\\_ViewStart.cshtml",
+              "RelativeDocumentMoniker": "EMS\\Views\\_ViewStart.cshtml",
+              "ToolTip": "D:\\visual studio\\EMS\\EMS\\Views\\_ViewStart.cshtml",
+              "RelativeToolTip": "EMS\\Views\\_ViewStart.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-26T18:13:52.876Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "Department.cs",
+              "DocumentMoniker": "D:\\visual studio\\EMS\\EMS\\Models\\Department.cs",
+              "RelativeDocumentMoniker": "EMS\\Models\\Department.cs",
+              "ToolTip": "D:\\visual studio\\EMS\\EMS\\Models\\Department.cs",
+              "RelativeToolTip": "EMS\\Models\\Department.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-26T16:41:16.73Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "_ValidationScriptsPartial.cshtml",
+              "DocumentMoniker": "D:\\visual studio\\EMS\\EMS\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "RelativeDocumentMoniker": "EMS\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "ToolTip": "D:\\visual studio\\EMS\\EMS\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "RelativeToolTip": "EMS\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-29T18:44:30.681Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "EmployeeType.cs",
+              "DocumentMoniker": "D:\\visual studio\\EMS\\EMS\\Models\\EmployeeType.cs",
+              "RelativeDocumentMoniker": "EMS\\Models\\EmployeeType.cs",
+              "ToolTip": "D:\\visual studio\\EMS\\EMS\\Models\\EmployeeType.cs",
+              "RelativeToolTip": "EMS\\Models\\EmployeeType.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-26T16:39:33.657Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "jquery.validate.unobtrusive.js",
+              "DocumentMoniker": "D:\\visual studio\\EMS\\EMS\\wwwroot\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.js",
+              "RelativeDocumentMoniker": "EMS\\wwwroot\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.js",
+              "ToolTip": "D:\\visual studio\\EMS\\EMS\\wwwroot\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.js",
+              "RelativeToolTip": "EMS\\wwwroot\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.js",
+              "ViewState": "AgIAAKkBAAAAAAAAAAAAABQAAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2025-11-23T17:32:29.449Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "Privacy.cshtml",
+              "DocumentMoniker": "D:\\visual studio\\EMS\\EMS\\Views\\Home\\Privacy.cshtml",
+              "RelativeDocumentMoniker": "EMS\\Views\\Home\\Privacy.cshtml",
+              "ToolTip": "D:\\visual studio\\EMS\\EMS\\Views\\Home\\Privacy.cshtml",
+              "RelativeToolTip": "EMS\\Views\\Home\\Privacy.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-25T14:01:13.366Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "site.js",
+              "DocumentMoniker": "D:\\visual studio\\EMS\\EMS\\wwwroot\\js\\site.js",
+              "RelativeDocumentMoniker": "EMS\\wwwroot\\js\\site.js",
+              "ToolTip": "D:\\visual studio\\EMS\\EMS\\wwwroot\\js\\site.js",
+              "RelativeToolTip": "EMS\\wwwroot\\js\\site.js",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2025-10-26T17:53:02.977Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "site.css",
+              "DocumentMoniker": "D:\\visual studio\\EMS\\EMS\\wwwroot\\css\\site.css",
+              "RelativeDocumentMoniker": "EMS\\wwwroot\\css\\site.css",
+              "ToolTip": "D:\\visual studio\\EMS\\EMS\\wwwroot\\css\\site.css",
+              "RelativeToolTip": "EMS\\wwwroot\\css\\site.css",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-10-26T17:53:05.056Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "20251106172353_first.cs",
+              "DocumentMoniker": "D:\\visual studio\\EMS\\EMS\\Migrations\\20251106172353_first.cs",
+              "RelativeDocumentMoniker": "EMS\\Migrations\\20251106172353_first.cs",
+              "ToolTip": "D:\\visual studio\\EMS\\EMS\\Migrations\\20251106172353_first.cs",
+              "RelativeToolTip": "EMS\\Migrations\\20251106172353_first.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAswAoAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-06T17:23:53.977Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "Designation.cs",
+              "DocumentMoniker": "D:\\visual studio\\EMS\\EMS\\Models\\Designation.cs",
+              "RelativeDocumentMoniker": "EMS\\Models\\Designation.cs",
+              "ToolTip": "D:\\visual studio\\EMS\\EMS\\Models\\Designation.cs",
+              "RelativeToolTip": "EMS\\Models\\Designation.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-26T16:40:39.469Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "EMS.csproj",
+              "DocumentMoniker": "D:\\visual studio\\EMS\\EMS\\EMS.csproj",
+              "RelativeDocumentMoniker": "EMS\\EMS.csproj",
+              "ToolTip": "D:\\visual studio\\EMS\\EMS\\EMS.csproj",
+              "RelativeToolTip": "EMS\\EMS.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-11-06T17:22:17.129Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

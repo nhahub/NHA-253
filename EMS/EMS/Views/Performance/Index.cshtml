@@ -1,0 +1,191 @@
+﻿@model EMS.ViewModels.PerformanceViewModel
+@{
+    ViewData["Title"] = "Performance Analytics";
+}
+
+<div class="container mt-1">
+    <div class="row">
+        <div class="col-md-12">
+            <!-- Header -->
+            <div class="d-flex justify-content-between align-items-center mb-4 p-3 rounded shadow-sm" style="background-color: #1e3a8a;">
+                <h2 class="mb-0 text-white"><i class="bi bi-graph-up"></i> @ViewData["Title"]</h2>
+                <button class="btn btn-light" onclick="window.print()">
+                    <i class="bi bi-printer"></i> Print Report
+                </button>
+            </div>
+
+            <!-- Key Metrics Cards -->
+            <div class="row g-4 mb-4">
+                <div class="col-md-3 col-sm-6">
+                    <div class="card border-0 shadow-sm h-100">
+                        <div class="card-body text-center p-4" style="background: linear-gradient(135deg, #1e3a8a 0%, #3b82f6 100%);">
+                            <i class="bi bi-people-fill display-4 text-white mb-2"></i>
+                            <h3 class="fw-bold text-white mb-1">@Model.TotalEmployees</h3>
+                            <p class="text-white mb-0">Total Employees</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-3 col-sm-6">
+                    <div class="card border-0 shadow-sm h-100">
+                        <div class="card-body text-center p-4" style="background: linear-gradient(135deg, #059669 0%, #10b981 100%);">
+                            <i class="bi bi-trophy-fill display-4 text-white mb-2"></i>
+                            <h3 class="fw-bold text-white mb-1">@Model.TopPerformers</h3>
+                            <p class="text-white mb-0">Top Performers</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-3 col-sm-6">
+                    <div class="card border-0 shadow-sm h-100">
+                        <div class="card-body text-center p-4" style="background: linear-gradient(135deg, #d97706 0%, #f59e0b 100%);">
+                            <i class="bi bi-calendar-check-fill display-4 text-white mb-2"></i>
+                            <h3 class="fw-bold text-white mb-1">@Model.AverageAttendance%</h3>
+                            <p class="text-white mb-0">Avg Attendance</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-3 col-sm-6">
+                    <div class="card border-0 shadow-sm h-100">
+                        <div class="card-body text-center p-4" style="background: linear-gradient(135deg, #7c3aed 0%, #a78bfa 100%);">
+                            <i class="bi bi-star-fill display-4 text-white mb-2"></i>
+                            <h3 class="fw-bold text-white mb-1">@Model.AverageRating.ToString("F1")</h3>
+                            <p class="text-white mb-0">Avg Performance Rating</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Department Performance -->
+            <div class="card mb-4 shadow-sm">
+                <div class="card-header text-white d-flex justify-content-between align-items-center" style="background-color: #1e3a8a;">
+                    <h5 class="mb-0"><i class="bi bi-building"></i> Department Performance</h5>
+                </div>
+                <div class="card-body">
+                    <div class="table-responsive">
+                        <table class="table table-hover">
+                            <thead class="table-light">
+                                <tr>
+                                    <th>Department</th>
+                                    <th class="text-center">Employees</th>
+                                    <th class="text-center">Avg Rating</th>
+                                    <th class="text-center">Attendance %</th>
+                                    <th>Performance</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                @foreach (var dept in Model.DepartmentPerformance)
+                                {
+                                    <tr>
+                                        <td class="fw-semibold">@dept.DepartmentName</td>
+                                        <td class="text-center">
+                                            <span class="badge bg-secondary">@dept.EmployeeCount</span>
+                                        </td>
+                                        <td class="text-center">
+                                            <span class="badge" style="background-color: @GetRatingColor(dept.AverageRating);">
+                                                @dept.AverageRating.ToString("F1") <i class="bi bi-star-fill"></i>
+                                            </span>
+                                        </td>
+                                        <td class="text-center">@dept.AttendanceRate%</td>
+                                        <td>
+                                            <div class="progress" style="height: 25px;">
+                                                <div class="progress-bar" role="progressbar"
+                                                     style="width: @dept.AverageRating*20%; background-color: @GetRatingColor(dept.AverageRating);"
+                                                     aria-valuenow="@dept.AverageRating" aria-valuemin="0" aria-valuemax="5">
+                                                    @dept.AverageRating.ToString("F1")/5.0
+                                                </div>
+                                            </div>
+                                        </td>
+                                    </tr>
+                                }
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Top Performers Section -->
+            <div class="card mb-4 shadow-sm">
+                <div class="card-header text-white d-flex justify-content-between align-items-center" style="background-color: #059669;">
+                    <h5 class="mb-0"><i class="bi bi-trophy"></i> Top Performers This Month</h5>
+                </div>
+                <div class="card-body">
+                    <div class="row g-3">
+                        @for (int i = 0; i < Model.TopPerformersList.Count && i < 6; i++)
+                        {
+                            var performer = Model.TopPerformersList[i];
+                            <div class="col-md-4">
+                                <div class="card border-0 shadow-sm h-100">
+                                    <div class="card-body text-center p-3">
+                                        @if (i == 0)
+                                        {
+                                            <i class="bi bi-award-fill display-4 text-warning mb-2"></i>
+                                        }
+                                        else if (i == 1)
+                                        {
+                                            <i class="bi bi-award-fill display-4" style="color: #c0c0c0;"></i>
+                                        }
+                                        else if (i == 2)
+                                        {
+                                            <i class="bi bi-award-fill display-4" style="color: #cd7f32;"></i>
+                                        }
+                                        else
+                                        {
+                                            <i class="bi bi-person-circle display-4" style="color: #1e3a8a;"></i>
+                                        }
+                                        <h6 class="fw-bold mb-1">@performer.EmployeeName</h6>
+                                        <p class="text-muted mb-2 small">@performer.Department</p>
+                                        <div class="d-flex justify-content-center align-items-center gap-2">
+                                            <span class="badge" style="background-color: #059669;">
+                                                @performer.Rating.ToString("F1") <i class="bi bi-star-fill"></i>
+                                            </span>
+                                            <span class="badge bg-info">
+                                                @performer.TasksCompleted Tasks
+                                            </span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        }
+                    </div>
+                </div>
+            </div>
+
+            <!-- Recent Activities -->
+            <div class="card shadow-sm">
+                <div class="card-header text-white" style="background-color: #1e3a8a;">
+                    <h5 class="mb-0"><i class="bi bi-clock-history"></i> Recent Performance Updates</h5>
+                </div>
+                <div class="card-body">
+                    <div class="list-group list-group-flush">
+                        @foreach (var activity in Model.RecentActivities)
+                        {
+                            <div class="list-group-item px-0">
+                                <div class="d-flex justify-content-between align-items-center">
+                                    <div>
+                                        <h6 class="mb-1 fw-semibold">@activity.EmployeeName</h6>
+                                        <p class="mb-1 text-muted small">@activity.Activity</p>
+                                        <small class="text-muted">
+                                            <i class="bi bi-calendar3"></i> @activity.Date.ToString("MMM dd, yyyy")
+                                        </small>
+                                    </div>
+                                    <span class="badge" style="background-color: @GetRatingColor(activity.Rating);">
+                                        @activity.Rating <i class="bi bi-star-fill"></i>
+                                    </span>
+                                </div>
+                            </div>
+                        }
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+@functions {
+    private string GetRatingColor(decimal rating)
+    {
+        if (rating >= 4.5m) return "#059669";
+        if (rating >= 3.5m) return "#3b82f6";
+        if (rating >= 2.5m) return "#f59e0b";
+        return "#dc2626";
+    }
+}

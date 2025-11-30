@@ -1,0 +1,275 @@
+﻿@model EMS.ViewModels.DepartmentListViewModel
+@{
+    ViewData["Title"] = "Department Management";
+}
+
+<div class="container mt-1">
+    <div class="row">
+        <div class="col-md-12">
+            <!-- Header -->
+            <div class="d-flex justify-content-between align-items-center mb-4 p-3 bg-light rounded shadow-sm">
+                <h2 class="mb-0 text-primary"><i class="bi bi-building"></i> @ViewData["Title"]</h2>
+                <button class="btn btn-success btn-lg" data-bs-toggle="modal" data-bs-target="#addDepartmentModal">
+                    <i class="bi bi-plus-circle"></i> Add Department
+                </button>
+            </div>
+
+            @if (TempData["SuccessMessage"] != null)
+            {
+                <div class="alert alert-success alert-dismissible fade show" role="alert">
+                    <i class="bi bi-check-circle-fill me-2"></i>@TempData["SuccessMessage"]
+                    <button type="button" class="btn-close" data-bs-dismiss="alert"></button>
+                </div>
+            }
+
+            @if (TempData["ErrorMessage"] != null)
+            {
+                <div class="alert alert-danger alert-dismissible fade show" role="alert">
+                    <i class="bi bi-exclamation-triangle-fill me-2"></i>@TempData["ErrorMessage"]
+                    <button type="button" class="btn-close" data-bs-dismiss="alert"></button>
+                </div>
+            }
+
+            <!-- Departments Grid -->
+            <div class="row g-4">
+                @foreach (var dept in Model.Departments)
+                {
+                    <div class="col-md-6">
+                        <div class="card h-100 shadow-sm hover-card">
+                            <div class="card-header text-white d-flex justify-content-between align-items-center" style="background-color: #1e3a8a;">
+                                <h5 class="mb-0"><i class="bi bi-building-fill me-2"></i>@dept.Name</h5>
+                                <div class="dropdown">
+                                    <button class="btn btn-sm btn-light dropdown-toggle" type="button" data-bs-toggle="dropdown">
+                                        <i class="bi bi-three-dots-vertical"></i>
+                                    </button>
+                                    <ul class="dropdown-menu">
+                                        <li>
+                                            <a class="dropdown-item" href="#" data-bs-toggle="modal" data-bs-target="#editDepartmentModal@(dept.Id)">
+                                                <i class="bi bi-pencil me-2"></i>Edit
+                                            </a>
+                                        </li>
+                                        <li>
+                                            <a class="dropdown-item text-danger" href="#" data-bs-toggle="modal" data-bs-target="#deleteDepartmentModal@(dept.Id)">
+                                                <i class="bi bi-trash me-2"></i>Delete
+                                            </a>
+                                        </li>
+                                    </ul>
+                                </div>
+                            </div>
+                            <div class="card-body">
+                                <div class="row mb-3">
+                                    <div class="col-6">
+                                        <div class="text-center p-3 rounded" style="background-color: #f0f9ff;">
+                                            <h3 class="mb-0 fw-bold" style="color: #1e3a8a;">@dept.EmployeeCount</h3>
+                                            <p class="text-muted mb-0 small">Employees</p>
+                                        </div>
+                                    </div>
+                                    <div class="col-6">
+                                        <div class="text-center p-3 rounded" style="background-color: #f0fdf4;">
+                                            <h3 class="mb-0 fw-bold" style="color: #059669;">@dept.DesignationCount</h3>
+                                            <p class="text-muted mb-0 small">Designations</p>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <!-- Designations List -->
+                                <div class="mb-3">
+                                    <h6 class="fw-semibold mb-2"><i class="bi bi-briefcase me-1"></i> Designations:</h6>
+                                    @if (dept.Designations.Any())
+                                    {
+                                        <div class="d-flex flex-wrap gap-2">
+                                            @foreach (var desig in dept.Designations)
+                                            {
+                                                <span class="badge bg-secondary p-2">@desig</span>
+                                            }
+                                        </div>
+                                    }
+                                    else
+                                    {
+                                        <p class="text-muted small mb-0">No designations added yet</p>
+                                    }
+                                </div>
+
+                                <a asp-controller="Employee" asp-action="List" asp-route-departmentId="@dept.Id" class="btn btn-sm btn-outline-primary w-100">
+                                    <i class="bi bi-eye me-1"></i> View Employees
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Edit Modal for this department -->
+                    <div class="modal fade" id="editDepartmentModal@(dept.Id)" tabindex="-1">
+                        <div class="modal-dialog modal-lg">
+                            <div class="modal-content">
+                                <div class="modal-header" style="background-color: #1e3a8a;">
+                                    <h5 class="modal-title text-white">Edit Department</h5>
+                                    <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+                                </div>
+                                <form asp-controller="Department" asp-action="Update" method="post">
+                                    <div class="modal-body">
+                                        <input type="hidden" name="Id" value="@dept.Id" />
+
+                                        <div class="mb-3">
+                                            <label class="form-label fw-semibold">Department Name</label>
+                                            <input type="text" name="Name" class="form-control" value="@dept.Name" required />
+                                        </div>
+
+                                        <hr>
+
+                                        <div class="mb-3">
+                                            <label class="form-label fw-semibold">Designations</label>
+                                            <div id="editDesignationsList@(dept.Id)">
+                                                @for (int i = 0; i < dept.Designations.Count; i++)
+                                                {
+                                                    <div class="input-group mb-2">
+                                                        <input type="text" name="Designations[@i]" class="form-control" value="@dept.Designations[i]" placeholder="Designation name" />
+                                                        <button type="button" class="btn btn-danger" onclick="this.parentElement.remove()">
+                                                            <i class="bi bi-trash"></i>
+                                                        </button>
+                                                    </div>
+                                                }
+                                            </div>
+                                            <button type="button" class="btn btn-sm btn-outline-primary" onclick="addEditDesignationField(@dept.Id)">
+                                                <i class="bi bi-plus"></i> Add Designation
+                                            </button>
+                                        </div>
+                                    </div>
+                                    <div class="modal-footer">
+                                        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cancel</button>
+                                        <button type="submit" class="btn text-white" style="background-color: #1e3a8a;">
+                                            <i class="bi bi-save"></i> Save Changes
+                                        </button>
+                                    </div>
+                                </form>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Delete Modal for this department -->
+                    <div class="modal fade" id="deleteDepartmentModal@(dept.Id)" tabindex="-1">
+                        <div class="modal-dialog">
+                            <div class="modal-content">
+                                <div class="modal-header bg-danger">
+                                    <h5 class="modal-title text-white">Delete Department</h5>
+                                    <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+                                </div>
+                                <div class="modal-body">
+                                    <p>Are you sure you want to delete <strong>@dept.Name</strong>?</p>
+                                    <p class="text-danger small mb-0">
+                                        <i class="bi bi-exclamation-triangle me-1"></i>
+                                        This action cannot be undone. This department has @dept.EmployeeCount employee(s) and @dept.DesignationCount designation(s).
+                                    </p>
+                                </div>
+                                <div class="modal-footer">
+                                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cancel</button>
+                                    <form asp-controller="Department" asp-action="Delete" method="post" class="d-inline">
+                                        <input type="hidden" name="Id" value="@dept.Id" />
+                                        <button type="submit" class="btn btn-danger">
+                                            <i class="bi bi-trash"></i> Delete
+                                        </button>
+                                    </form>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                }
+            </div>
+
+            @if (!Model.Departments.Any())
+            {
+                <div class="text-center py-5">
+                    <i class="bi bi-inbox display-1 text-muted"></i>
+                    <h4 class="mt-3 text-muted">No Departments Found</h4>
+                    <p class="text-muted">Click "Add Department" to create your first department.</p>
+                </div>
+            }
+        </div>
+    </div>
+</div>
+
+<!-- Add Department Modal -->
+<div class="modal fade" id="addDepartmentModal" tabindex="-1">
+    <div class="modal-dialog modal-lg">
+        <div class="modal-content">
+            <div class="modal-header" style="background-color: #1e3a8a;">
+                <h5 class="modal-title text-white">Add New Department</h5>
+                <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+            </div>
+            <form asp-controller="Department" asp-action="Create" method="post">
+                <div class="modal-body">
+                    <div class="mb-3">
+                        <label class="form-label fw-semibold">Department Name</label>
+                        <input type="text" name="Name" class="form-control" placeholder="Enter department name" required />
+                    </div>
+
+                    <hr>
+
+                    <div class="mb-3">
+                        <label class="form-label fw-semibold">Designations (Optional)</label>
+                        <small class="text-muted d-block mb-2">Add job titles/positions for this department</small>
+                        <div id="designationsList">
+                            <div class="input-group mb-2">
+                                <input type="text" name="Designations[0]" class="form-control" placeholder="e.g., Manager, Developer, etc." />
+                                <button type="button" class="btn btn-danger" onclick="this.parentElement.remove()">
+                                    <i class="bi bi-trash"></i>
+                                </button>
+                            </div>
+                        </div>
+                        <button type="button" class="btn btn-sm btn-outline-primary" onclick="addDesignationField()">
+                            <i class="bi bi-plus"></i> Add Another Designation
+                        </button>
+                    </div>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cancel</button>
+                    <button type="submit" class="btn btn-success">
+                        <i class="bi bi-plus-circle"></i> Add Department
+                    </button>
+                </div>
+            </form>
+        </div>
+    </div>
+</div>
+
+<style>
+    .hover-card {
+        transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+        .hover-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px rgba(30, 58, 138, 0.15) !important;
+        }
+</style>
+
+<script>
+    let designationCounter = 1;
+
+    function addDesignationField() {
+        const container = document.getElementById('designationsList');
+        const newField = document.createElement('div');
+        newField.className = 'input-group mb-2';
+        newField.innerHTML = `
+            <input type="text" name="Designations[${designationCounter}]" class="form-control" placeholder="e.g., Manager, Developer, etc." />
+            <button type="button" class="btn btn-danger" onclick="this.parentElement.remove()">
+                <i class="bi bi-trash"></i>
+            </button>
+        `;
+        container.appendChild(newField);
+        designationCounter++;
+    }
+
+    function addEditDesignationField(deptId) {
+        const container = document.getElementById('editDesignationsList' + deptId);
+        const currentCount = container.children.length;
+        const newField = document.createElement('div');
+        newField.className = 'input-group mb-2';
+        newField.innerHTML = `
+            <input type="text" name="Designations[${currentCount}]" class="form-control" placeholder="Designation name" />
+            <button type="button" class="btn btn-danger" onclick="this.parentElement.remove()">
+                <i class="bi bi-trash"></i>
+            </button>
+        `;
+        container.appendChild(newField);
+    }
+</script>

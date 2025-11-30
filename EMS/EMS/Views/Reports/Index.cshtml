@@ -1,0 +1,246 @@
+﻿@model EMS.ViewModels.ReportsViewModel
+@{
+    ViewData["Title"] = "Reports";
+}
+
+<div class="container mt-1">
+    <div class="row">
+        <div class="col-md-12">
+            <!-- Header -->
+            <div class="d-flex justify-content-between align-items-center mb-4 p-3 rounded shadow-sm" style="background-color: #1e3a8a;">
+                <h2 class="mb-0 text-white"><i class="bi bi-file-earmark-bar-graph"></i> @ViewData["Title"]</h2>
+                <button class="btn btn-light" onclick="window.print()">
+                    <i class="bi bi-printer"></i> Print Report
+                </button>
+            </div>
+
+            <!-- Summary Cards -->
+            <div class="row g-4 mb-4">
+                <div class="col-md-3">
+                    <div class="card shadow-sm h-100">
+                        <div class="card-body text-center p-4" style="background: linear-gradient(135deg, #1e3a8a 0%, #3b82f6 100%);">
+                            <i class="bi bi-people-fill display-4 text-white mb-2"></i>
+                            <h3 class="fw-bold text-white mb-1">@Model.TotalEmployees</h3>
+                            <p class="text-white mb-0">Total Employees</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-3">
+                    <div class="card shadow-sm h-100">
+                        <div class="card-body text-center p-4" style="background: linear-gradient(135deg, #059669 0%, #10b981 100%);">
+                            <i class="bi bi-building-fill display-4 text-white mb-2"></i>
+                            <h3 class="fw-bold text-white mb-1">@Model.TotalDepartments</h3>
+                            <p class="text-white mb-0">Departments</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-3">
+                    <div class="card shadow-sm h-100">
+                        <div class="card-body text-center p-4" style="background: linear-gradient(135deg, #7c3aed 0%, #a78bfa 100%);">
+                            <i class="bi bi-briefcase-fill display-4 text-white mb-2"></i>
+                            <h3 class="fw-bold text-white mb-1">@Model.TotalDesignations</h3>
+                            <p class="text-white mb-0">Designations</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-3">
+                    <div class="card shadow-sm h-100">
+                        <div class="card-body text-center p-4" style="background: linear-gradient(135deg, #d97706 0%, #f59e0b 100%);">
+                            <i class="bi bi-cash-stack display-4 text-white mb-2"></i>
+                            <h3 class="fw-bold text-white mb-1">$@Model.AverageSalary.ToString("N0")</h3>
+                            <p class="text-white mb-0">Avg Salary</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Filter Section -->
+            <div class="card mb-4 shadow-sm">
+                <div class="card-header text-white" style="background-color: #1e3a8a;">
+                    <h5 class="mb-0"><i class="bi bi-funnel"></i> Filter Reports</h5>
+                </div>
+                <div class="card-body">
+                    <form method="get" asp-controller="Reports" asp-action="Index" class="row g-3">
+                        <div class="col-md-4">
+                            <label class="form-label">Department</label>
+                            <select name="departmentId" class="form-select">
+                                <option value="">All Departments</option>
+                                @foreach (var dept in Model.Departments)
+                                {
+                                    <option value="@dept.Id" selected="@(dept.Id == Model.SelectedDepartmentId)">@dept.Name</option>
+                                }
+                            </select>
+                        </div>
+                        <div class="col-md-4">
+                            <label class="form-label">Employee Type</label>
+                            <select name="employeeTypeId" class="form-select">
+                                <option value="">All Types</option>
+                                @foreach (var type in Model.EmployeeTypes)
+                                {
+                                    <option value="@type.Id" selected="@(type.Id == Model.SelectedEmployeeTypeId)">@type.Name</option>
+                                }
+                            </select>
+                        </div>
+                        <div class="col-md-4 d-flex align-items-end">
+                            <button type="submit" class="btn text-white w-100" style="background-color: #1e3a8a;">
+                                <i class="bi bi-search"></i> Generate Report
+                            </button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+
+            <!-- Employees by Department -->
+            <div class="card mb-4 shadow-sm">
+                <div class="card-header text-white" style="background-color: #1e3a8a;">
+                    <h5 class="mb-0"><i class="bi bi-bar-chart-fill"></i> Employees by Department</h5>
+                </div>
+                <div class="card-body">
+                    <div class="table-responsive">
+                        <table class="table table-hover">
+                            <thead class="table-light">
+                                <tr>
+                                    <th>Department</th>
+                                    <th class="text-center">Employee Count</th>
+                                    <th class="text-center">Percentage</th>
+                                    <th>Distribution</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                @foreach (var dept in Model.DepartmentReport)
+                                {
+                                    var percentage = Model.TotalEmployees > 0 ? (dept.Count * 100.0 / Model.TotalEmployees) : 0;
+                                    <tr>
+                                        <td class="fw-semibold">@dept.DepartmentName</td>
+                                        <td class="text-center">
+                                            <span class="badge" style="background-color: #1e3a8a;">@dept.Count</span>
+                                        </td>
+                                        <td class="text-center">@percentage.ToString("F1")%</td>
+                                        <td>
+                                            <div class="progress" style="height: 25px;">
+                                                <div class="progress-bar" role="progressbar"
+                                                     style="width: @percentage%; background-color: #1e3a8a;"
+                                                     aria-valuenow="@percentage" aria-valuemin="0" aria-valuemax="100">
+                                                    @dept.Count
+                                                </div>
+                                            </div>
+                                        </td>
+                                    </tr>
+                                }
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Employees by Gender -->
+            <div class="card mb-4 shadow-sm">
+                <div class="card-header text-white" style="background-color: #1e3a8a;">
+                    <h5 class="mb-0"><i class="bi bi-pie-chart-fill"></i> Employees by Gender</h5>
+                </div>
+                <div class="card-body">
+                    <div class="row">
+                        @foreach (var gender in Model.GenderReport)
+                        {
+                            var percentage = Model.TotalEmployees > 0 ? (gender.Count * 100.0 / Model.TotalEmployees) : 0;
+                            <div class="col-md-4 mb-3">
+                                <div class="card text-center border-0" style="background-color: #f8fafc;">
+                                    <div class="card-body p-4">
+                                        <i class="bi bi-person-circle display-3 mb-2" style="color: #1e3a8a;"></i>
+                                        <h3 class="fw-bold mb-1">@gender.Count</h3>
+                                        <p class="text-muted mb-1">@gender.Gender</p>
+                                        <span class="badge bg-primary">@percentage.ToString("F1")%</span>
+                                    </div>
+                                </div>
+                            </div>
+                        }
+                    </div>
+                </div>
+            </div>
+
+            <!-- Recent Hires -->
+            <div class="card mb-4 shadow-sm">
+                <div class="card-header text-white" style="background-color: #1e3a8a;">
+                    <h5 class="mb-0"><i class="bi bi-calendar-check"></i> Recent Hires (Last 30 Days)</h5>
+                </div>
+                <div class="card-body">
+                    @if (Model.RecentHires.Any())
+                    {
+                        <div class="table-responsive">
+                            <table class="table table-hover">
+                                <thead class="table-light">
+                                    <tr>
+                                        <th>Name</th>
+                                        <th>Department</th>
+                                        <th>Designation</th>
+                                        <th>Hire Date</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    @foreach (var emp in Model.RecentHires)
+                                    {
+                                        <tr>
+                                            <td class="fw-semibold">@emp.FullName</td>
+                                            <td>@emp.Department</td>
+                                            <td>@emp.Designation</td>
+                                            <td>
+                                                <span class="badge bg-success">@emp.HireDate.ToString("MMM dd, yyyy")</span>
+                                            </td>
+                                        </tr>
+                                    }
+                                </tbody>
+                            </table>
+                        </div>
+                    }
+                    else
+                    {
+                        <p class="text-muted mb-0 text-center py-3">No recent hires in the last 30 days.</p>
+                    }
+                </div>
+            </div>
+
+            <!-- Employee Type Distribution -->
+            <div class="card shadow-sm">
+                <div class="card-header text-white" style="background-color: #1e3a8a;">
+                    <h5 class="mb-0"><i class="bi bi-diagram-3-fill"></i> Employees by Type</h5>
+                </div>
+                <div class="card-body">
+                    <div class="table-responsive">
+                        <table class="table table-hover">
+                            <thead class="table-light">
+                                <tr>
+                                    <th>Employee Type</th>
+                                    <th class="text-center">Count</th>
+                                    <th class="text-center">Percentage</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                @foreach (var type in Model.EmployeeTypeReport)
+                                {
+                                    var percentage = Model.TotalEmployees > 0 ? (type.Count * 100.0 / Model.TotalEmployees) : 0;
+                                    <tr>
+                                        <td class="fw-semibold">@type.EmployeeTypeName</td>
+                                        <td class="text-center">
+                                            <span class="badge bg-info">@type.Count</span>
+                                        </td>
+                                        <td class="text-center">
+                                            <span class="badge bg-secondary">@percentage.ToString("F1")%</span>
+                                        </td>
+                                    </tr>
+                                }
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<style>
+    @@media print {
+        .btn, .navbar, footer, .card-header {
+            display: none !important;
+        }
+    }
+</style>
